@@ -1,2 +1,12 @@
 # Description fonctionnelle
 
+## Fonctionnement détaillé de l'application
+
+Cette application permet de gérer une liste de tâches (todo-list) sans devoir enregistrer un compte, la seule limitation étant de devoir utiliser le même navigateur.
+
+En résumé, on peut créer des todos, les éditer, les supprimer, les terminer, les réactiver et les filtrer par statut.
+
+Nous allons voir dans le détail toutes les actions possible sur notre application.
+
+## Accueil
+En lançant l'application, vous arrivez sur l'unique page du site.
