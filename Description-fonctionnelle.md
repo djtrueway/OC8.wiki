@@ -25,5 +25,22 @@ Appuyez sur la touche Entrée du clavier pour ajouter le todo à la liste :
 
 Vous pouvez ajouter autant de todos que vous le souhaitez en répétant l'opération :![many todo](https://github.com/WilliamVercken/OpenClassrooms-Projet-8-To-do-List-Javascript/wiki/images/fonctionnel-005.png)
 
+## Modifier le titre d'un todo
+Passez votre souris le todo dont vous souhaitez modifier le titre et cliquez sur la zone entre la checkbox (à gauche) et la croix de suppression (à droite) :
 
+![edit todo](https://github.com/WilliamVercken/OpenClassrooms-Projet-8-To-do-List-Javascript/wiki/images/fonctionnel-006.png)
+
+Un champ de saisie vous permet alors de modifier le texte. Il vous suffira alors d'appuyer sur la touche Entrée de votre clavier pour valider la modification :
+
+![gjj](https://github.com/WilliamVercken/OpenClassrooms-Projet-8-To-do-List-Javascript/wiki/images/fonctionnel-007.png)
+
+## Supprimer un todo
+Passez votre souris sur le todo que vous souhaitez supprimer puis cliquez sur la croix de suppression située à droite :
+
+![todo](https://github.com/WilliamVercken/OpenClassrooms-Projet-8-To-do-List-Javascript/wiki/images/fonctionnel-008.png)
+
+Le todo disparaît immédiatement .
+
+## Terminer un todo
+Quand vous avez fini une tâche, cliquez sur la checkbox située à gauche du todo :
 
