@@ -54,3 +54,78 @@ Ce fichier va initialiser le model et s'occupera de récupérer et de gérer les
 * Model.prototype.remove : Supprime un model du stockage.
 * Model.prototype.removeAll : Supprime tous les models du stockage.
 * Model.prototype.getCount : Compte le nombre de todos.
+
+
+## template.js
+Contrairement au modèle classique de MVC, le code HTML n'est pas géré dans la view mais dans le fichier template.js. Nous allons décrire la fonction Template et ses méthodes. À noter que ces méthodes ne sont appelées que dans les fichiers template.js et view.js.
+
+* Template : Fourni un template par défaut.
+* Template.prototype.show : Récupère le template par défaut et y injecte les informations du todo.
+* Template.prototype.itemCounter : Gère l'affichage du nombre de todos.
+* Template.prototype.clearCompletedButton : Gère l'affichage du bouton "Clear completed".
+
+## view.js
+Ce fichier va se concentrer sur l'affichage. Les fonctions vont se charger de prendre les données qu'on lui donne (depuis model.js via controller.js) et de les afficher en se servant du template qu'on aura défini dans template.js.
+
+Bien qu'il n'y ai pas de code HTML (comme dit précédemment, cette partie est dans le fichier template.js), c'est pourtant bien le code HTML de la page qui sera modifiée à travers les fonctions de ce fichier.
+
+Il y a deux methods principales liée à la fonction View : bind et render. Toutes les autres sont utilisées par ces deux methods. Nous allons tout détaillé, dans l'ordre d'écriture du code :
+
+* View : Définit le template à utiliser et prépare les éléments à cibler via les class CSS.
+* View.prototype._removeItem : Supprimer un todo.
+* View.prototype._clearCompletedButton : Affiche ou cache le bouton "Clear completed".
+* View.prototype._setFilter : "Active" visuellement le bouton de filtre sélectionné.
+* View.prototype._elementComplete : Raye ou déraye un todo.
+* View.prototype._editItem : Gère l'affichage lors de l'édition du titre d'un todo existante.
+* View.prototype._editItemDone : Remet un affichage normal au todo qui vient d'être modifié.
+* View.prototype.render : Va, selon les paramètres utilisés, lancé une des fonctions suivantes.
+* showEntries : affiche les todos.
+* removeItem : retire un todo.
+* updateElementCount : met à jour le nombre de todos.
+* clearCompletedButton : mets à jour le bouton Clear completed.
+* contentBlockVisibility : affiche ou masque le "footer" de la todo-list.
+* toggleAll : Check tous les éléments.
+* setFilter : Gère l'affichage des filtres.
+* clearNewTodo : Vide le champ texte principal de la todo-list.
+* elementComplete : Gère l'affichage d'un todo complété.
+* editItem : Gère l'affichage d'un todo en cours de modification.
+* editItemDone : Gère l'affichage d'un todo dont la modification vient d'être terminée.
+* View.prototype._itemId : Récupère l'ID d'un todo.
+* View.prototype._bindItemEditDone : Gère l'affichage lors de la perte de focus du todo en cours d'édition.
+* View.prototype._bindItemEditCancel : Gère l'affichage du todo dont la modification est annulée.
+* View.prototype.bind : Attache un gestionnaire d'évènement, avec des évènements javascript associées qui permettront d'effectuer le rendu.
+
+## controller.js
+C'est dans ce fichier que les données de la base (Model) et l'affichage du site (View) seront mis en relation en fonction des actions de l'utilisateur. Quand une action sera effectuée, le controller fera en sorte que cela affecte à la fois les données et l'affichage.
+
+* Controller : Crée le lien entre le model et la view.
+* Controller.prototype.setView : Initialise la vue.
+* Controller.prototype.showAll : Affiche tous les todos.
+* Controller.prototype.showActive : Affiche les todos actifs.
+* Controller.prototype.showCompleted : Affiche les todos complétés.
+* Controller.prototype.addItem : Ajoute un todo.
+* Controller.prototype.editItem : Modifie le titre d'un todo.
+* Controller.prototype.editItemSave : Enregistrer un todo dont le titre a été modifié.
+* Controller.prototype.editItemCancel : Annule la modification du titre d'un todo.
+* Controller.prototype.removeItem : Supprime un todo.
+* Controller.prototype.removeCompletedItems : Supprime tous les todos complétés.
+* Controller.prototype.toggleComplete : Coche ou décoche un todo.
+* Controller.prototype.toggleAll : Coche ou décoche tous les todos.
+* Controller.prototype._updateCount : Met à jour le nombre de todos.
+* Controller.prototype._filter : Filtre les todos selon leur statut.
+* Controller.prototype._updateFilterState : Mets à jour le statut coché selon l'url.
+
+## Tests unitaires
+Nous utilisons Jasmine pour tester notre application. Pour lancer les tests, il suffit d'ouvrir le fichier SpecRunner.html situé dans le dossier test.
+
+Les tests se trouvent dans le fichier ControllerSpec.js et vérifient la plupart des cas d'utilisation du site, comme par exemple :
+
+* Le chargement de l'affichage "All" quand on arrive sur le site.
+* Le chargement des todos filtrés, en fonction du hashtag présent dans l'url du site.
+* L'affichage du footer de la todo-list en fonction de la présence ou non de todos.
+* L'affichage du bouton "Clear completed" ou non.
+* L'activation ou désactivation des todos.
+* L'ajout ou la suppression de todos,
+* L'affichage du champ texte.
+* L'édition du titre d'un todo.
+etc...
