@@ -44,3 +44,26 @@ Le todo disparaît immédiatement .
 ## Terminer un todo
 Quand vous avez fini une tâche, cliquez sur la checkbox située à gauche du todo :
 
+![end todo](https://github.com/WilliamVercken/OpenClassrooms-Projet-8-To-do-List-Javascript/wiki/images/fonctionnel-010.png)
+
+Le todo passe alors du statut "Active" au statut "Completed":
+
+![](https://github.com/WilliamVercken/OpenClassrooms-Projet-8-To-do-List-Javascript/wiki/images/fonctionnel-011.png)
+
+## Filtrer les todos selon leur statut
+Cliquez sur le bouton "Active" pour afficher les todos à terminer :
+
+![filtre todo](https://github.com/WilliamVercken/OpenClassrooms-Projet-8-To-do-List-Javascript/wiki/images/fonctionnel-012.png)
+
+Cliquez sur le bouton "Completed" pour afficher les todos terminés :
+
+![](https://github.com/WilliamVercken/OpenClassrooms-Projet-8-To-do-List-Javascript/wiki/images/fonctionnel-013.png)
+
+## Effacer tous les todos terminés
+Cliquez sur le bouton "Clear completed" pour effacer tous les todos terminés :
+
+![](https://github.com/WilliamVercken/OpenClassrooms-Projet-8-To-do-List-Javascript/wiki/images/fonctionnel-015.png)
+
+Ils disparaissent immédiatement :
+
+![](https://github.com/WilliamVercken/OpenClassrooms-Projet-8-To-do-List-Javascript/wiki/images/fonctionnel-016.png)
