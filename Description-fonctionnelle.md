@@ -67,3 +67,20 @@ Cliquez sur le bouton "Clear completed" pour effacer tous les todos terminés :
 Ils disparaissent immédiatement :
 
 ![](https://github.com/WilliamVercken/OpenClassrooms-Projet-8-To-do-List-Javascript/wiki/images/fonctionnel-016.png)
+
+## Terminer tous les todos en un clic
+Cliquez sur la flèche située à gauche du champ de saisie principale :
+
+![](https://github.com/WilliamVercken/OpenClassrooms-Projet-8-To-do-List-Javascript/wiki/images/fonctionnel-017.png)
+
+![](https://github.com/WilliamVercken/OpenClassrooms-Projet-8-To-do-List-Javascript/wiki/images/fonctionnel-018.png)
+
+## Réactiver tous les todos en un clic
+Si et seulement si tous les todos sont terminés, cliquez sur la flèche située à gauche du champ de saisie principale :
+
+![](https://github.com/WilliamVercken/OpenClassrooms-Projet-8-To-do-List-Javascript/wiki/images/fonctionnel-019.png)
+
+![](https://github.com/WilliamVercken/OpenClassrooms-Projet-8-To-do-List-Javascript/wiki/images/fonctionnel-020.png)
+
+
+
