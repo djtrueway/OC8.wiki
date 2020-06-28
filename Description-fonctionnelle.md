@@ -10,3 +10,11 @@ Nous allons voir dans le détail toutes les actions possible sur notre applicati
 
 ## Accueil
 En lançant l'application, vous arrivez sur l'unique page du site.
+
+![img todo](https://raw.githubusercontent.com/wiki/WilliamVercken/OpenClassrooms-Projet-8-To-do-List-Javascript/images/fonctionnel-001.png)
+
+## Ajouter un ou plusieurs todos
+Cliquez sur le champ de saisie :
+
+![write todo](https://github.com/WilliamVercken/OpenClassrooms-Projet-8-To-do-List-Javascript/wiki/images/fonctionnel-002.png)
+
