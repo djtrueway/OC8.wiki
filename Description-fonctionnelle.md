@@ -18,3 +18,12 @@ Cliquez sur le champ de saisie :
 
 ![write todo](https://github.com/WilliamVercken/OpenClassrooms-Projet-8-To-do-List-Javascript/wiki/images/fonctionnel-002.png)
 
+Saisissez un titre 
+Appuyez sur la touche Entrée du clavier pour ajouter le todo à la liste :
+
+![one todo](https://github.com/WilliamVercken/OpenClassrooms-Projet-8-To-do-List-Javascript/wiki/images/fonctionnel-004.png)
+
+Vous pouvez ajouter autant de todos que vous le souhaitez en répétant l'opération :![many todo](https://github.com/WilliamVercken/OpenClassrooms-Projet-8-To-do-List-Javascript/wiki/images/fonctionnel-005.png)
+
+
+
