@@ -9,7 +9,7 @@
 L'arborescence suivant (non complète) présente les dossiers et fichiers importants du projet.
 
 OC-8-To-do-List-Javascript
-
+``
 |
 │ index.html
 │
@@ -27,6 +27,7 @@ OC-8-To-do-List-Javascript
 └─── test
         ControllerSpec.js
         SpecRunner.html
+``
 Le dossier js contient le cœur même de l'application. Ce sont ces fichiers qui permettent de gérer entièrement la todo-list dans le fichier index.html .
 
 Le dossier node_modules contient le framework de test unitaire Jasmine et contiendra, suite à la commande npm install les fichiers nécessaires au bon affichage de l'application dans le navigateur.
