@@ -22,4 +22,11 @@ On peut néanmoins noter que les petites améliorations des scripts ont été b�
 * learn.json size 429b durée 10ms
 * favicon.ico size 430b durée 7ms
 
+# Optimisation
+
+* all.css size 8.8kb duree 19ms
+* all.js  size 14.2kb duree 19ms
+* learn size 329b duree 41ms
+* favicon size 430b size 28ms
+
 
