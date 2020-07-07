@@ -7,7 +7,7 @@ Les modifications des scripts ne sont pas assez importantes pour noter un énorm
 
 On peut néanmoins noter que les petites améliorations des scripts ont été bénéfiques.
 
-![dashboard chargement](https://github.com/WilliamVercken/OpenClassrooms-Projet-8-To-do-List-Javascript/wiki/images/fonctionnel-020.png)
+![dashboard chargement](https://github.com/djtrueway/OC8/blob/master/img/file%20load.png)
 
 * base.css size 2.1 kb  durée 17ms
 * index.css size 6.1 kb durée 60ms
@@ -23,6 +23,8 @@ On peut néanmoins noter que les petites améliorations des scripts ont été b�
 * favicon.ico size 430b durée 7ms
 
 # Optimisation
+
+![optimiser](https://github.com/djtrueway/OC8/blob/master/img/optimisation.png)
 
 * all.css size 8.8kb duree 19ms
 * all.js  size 14.2kb duree 19ms
