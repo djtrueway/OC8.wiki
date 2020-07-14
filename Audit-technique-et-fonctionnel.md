@@ -31,4 +31,103 @@ On peut néanmoins noter que les petites améliorations des scripts ont été b�
 * learn size 329b duree 41ms
 * favicon size 430b size 28ms
 
+#Comparaison de notre application avec celle d'un concurrent
+
+Nous allons comparer notre application avec la solution proposée par le site [todolistme](http://todolistme.net/).
+
+Les données techniques ont été relevées à partir de l'outil DevTools de Chrome, ainsi que des sites [GTMetrix](https://gtmetrix.com/) et [dareboost](https://www.dareboost.com/). Nous allons d'abord voir des graphiques présentant quelques un de ces résultats puis nous entrerons dans le détail.
+
+
+### Données de benchmark
+
+Poids des fichiers par type :
+
+
+Temps de chargement :
+
+
+Représentation visuelle du chargement :
+
+
+Nombre de requêtes par type :
+
+
+Dans le tableau suivant, nous allons cibler un point technique en particulier, faire un état des lieux du site concurrent, faire la même chose sur notre application, puis faire des préconisations pour les éventuelles évolutions de notre application.
+
+## Détails techniques et fonctionnels
+
+### Technique
+
+<table>
+    <tr>
+        <td>Point technique</td>
+        <td>TodoListMe</td>
+        <td>Notre application</td>
+        <td>Préconisations</td>
+    </tr>
+    <tr>
+      <td>Poids et temps de chargement</td>
+      <td> Poids : 1.7 Mo <br>
+           Chargement :3.68 s
+      </td>
+      <td>Poids : 14 ko <br>
+           Chargement :598 ms
+      </td>
+     <td>Dans un contexte actuel où plus de la moitié du trafic se fait sur mobile, TodoListMe est beaucoup trop lourd. Il est impératif pour notre application de garder un œil sur ces élements et de rester sous la barre des 2 secondes de chargement. Évitons autant que possible le recours à des frameworks javascript ou css. L'application est assez légère en fonctionnalités pour s'en passer actuellement.</td>
+    </tr>
+
+   <tr>
+      <td>Nombre de requêtes</td>
+      <td> 83
+      </td>
+      <td>5 
+      </td>
+     <td>Il est important d'avoir le moins de requêtes possible vers des fichiers. TodoListMe appelle beaucoup trop de fichiers javascript et d'images ! Pour notre application, nous devrions concaténer les fichiers javascript puis les minifier. Nous devrions faire la même chose pour les fichiers CSS.
+Pour les images, si nous en utilisons très peu nous pouvons rester sur du format en base64. Mais si nous en ajoutons, nous devrons créer des sprites CSS afin réduire drastiquement les requêtes. Il sera aussi impératif de vérifier le format des images ainsi que leur compression.</td>
+    </tr>
+
+<tr>
+      <td>Scripts externes</td>
+      <td> jQuery, jQuery UI, Twitter, Facebook, Google Plus, Google Analytics, publicités...
+      </td>
+      <td> Aucun
+      </td>
+     <td>Tous ces scripts ont deux inconvénients : ils peuvent être lourds et ils peuvent également retarder l'affichage d'éléments sur le site si l'application externe ne répond pas suffisamment vite. Il est possible d'utiliser des alternatives sans script pour certaines fonctionnalités, comme le partage sur les réseaux sociaux par exemple. Si nous devions ajouter des scripts externes, nous devrions toujours faire en sorte de les charger de manière asynchrone afin qu'ils ne bloquent pas l'affichage des éléments du site.</td>
+    </tr>
+
+<tr>
+      <td>Code Javascript</td>
+      <td> - De nombreuses dépendances à des scripts et frameworks externes.
+- Fichiers non concaténés.
+- Fichiers minifiés, sauf jQuery UI.
+      </td>
+      <td>- Aucun script externe appelé.
+- Fichiers  concaténés.
+- Fichiers  minifiés.
+- Structure du code en MVC.
+      </td>
+     <td>les fichiers javascript devraient être concaténés puis minifié. Nous pourrions également écrire un code plus proche des normes actuelles en réécrivant l'application entière en ES6 et en utilisant Babel afin de fournir un code fonctionnel pour la plupart des navigateurs utilisés</td>
+    </tr>
+
+<tr>
+      <td>HTTPS</td>
+      <td> Pas de HTTPS
+      </td>
+      <td> HTTPS
+      </td>
+     <td>Mettre en place un chiffrement SSL pour notre application afin de garantir la sécurité des données lors de la communication entre le visiteur et l'application.</td>
+    </tr>
+
+
+
+
+</table>
+
+## Résumé
+
+Notre application est extrêmement rapide, mais il est moins complet que TodoListMe mais nécessite quelques améliorations.
+
+Si nous devions ajouter des fonctionnalités en priorité, cela serait l'ajout d'une fonction d'import / export de todos, car actuellement notre application est limitée à une utilisation très ponctuelle. Nous pourrions également penser à créer des listes de todos et la possibilité de réordonner les listes et les todos.
+
+Rien que cela suffirait à rendre l'outil plus attractif pour une utilisation quotidienne.
 
