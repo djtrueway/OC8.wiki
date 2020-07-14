@@ -42,14 +42,25 @@ Les données techniques ont été relevées à partir de l'outil DevTools de Chr
 
 Poids des fichiers par type :
 
+![poids des fichiers](https://github.com/djtrueway/OC8/blob/master/img/poids%20des%20fichiers.png)
 
 Temps de chargement :
 
+![](https://github.com/djtrueway/OC8/blob/master/img/temps%20de%20chargement.png)
 
 Représentation visuelle du chargement :
 
+![](https://github.com/djtrueway/OC8/blob/master/img/comparaison%20en%20image.png)
+
 
 Nombre de requêtes par type :
+![](https://github.com/djtrueway/OC8/blob/master/img/nombre%20de%20requetes.png)
+
+Résumé du compte rendu de Dareboost :
+
+![](https://github.com/djtrueway/OC8/blob/master/img/trueway.png)
+
+![](https://github.com/djtrueway/OC8/blob/master/img/todo.png)
 
 
 Dans le tableau suivant, nous allons cibler un point technique en particulier, faire un état des lieux du site concurrent, faire la même chose sur notre application, puis faire des préconisations pour les éventuelles évolutions de notre application.
