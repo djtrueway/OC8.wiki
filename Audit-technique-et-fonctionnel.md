@@ -40,6 +40,8 @@ Les données techniques ont été relevées à partir de l'outil DevTools de Chr
 
 ### Données de benchmark
 
+![](https://github.com/djtrueway/OC8/blob/master/img/legende.png)
+
 Poids des fichiers par type :
 
 ![poids des fichiers](https://github.com/djtrueway/OC8/blob/master/img/poids%20des%20fichiers.png)
