@@ -17,3 +17,7 @@ Depuis la reprise du projet, quelques modifications ont été faites au code. Il
 
 * Suppression du 'console.log()' dans la method 'removeItem' de 'Controller()' : Suppresion d'un console.log().
 * utilisation de plugins gulp pour optimiser les téléchargements de fichiers javascript et css afin de minimiser, concaténer et optimiser le code de production
+
+## Les tests unitaire
+
+*Ajout de nouveaux tests unitaires : De nombreux tests unitaires étaient présents, mais certains n'étaient que mentionnés sans avoir de réelle vérifications. J'ai donc complété les tests unitaires manquants (marqués par un commentaire // SPEC: COMPLETED, NEED REVIEW).
