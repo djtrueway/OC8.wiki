@@ -8,7 +8,8 @@
 ## installation pour production
 * Téléchargez la dernière version du projet ou clonez le sur votre machine avec la commande git clone https://github.com/djtrueway/OC8.git .
 * Une fois les fichiers installés dans un repertoire, allez dans ce repertoire et lancer la commande npm install pour y installer les dépendances.
-* pour optimiser l'application en production lancer npm run compile afin que gulp default soit lancé pour optimiser l'application
+* pour optimiser l'application en production lancer npm run compile afin que gulp default soit lancé pour optimiser l'application.
+* Lisez le code html, pour remplacer les fichiers de développement par les fichiers de production.
 * Lancez le fichier index.html qui se trouve à la racine du projet.
 
 ## Vue d'ensemble
