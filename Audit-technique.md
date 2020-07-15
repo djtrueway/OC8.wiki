@@ -67,7 +67,7 @@ Résumé du compte rendu de Dareboost :
 
 Dans le tableau suivant, nous allons cibler un point technique en particulier, faire un état des lieux du site concurrent, faire la même chose sur notre application, puis faire des préconisations pour les éventuelles évolutions de notre application.
 
-## Détails techniques et fonctionnels
+## Détails techniques 
 
 ### Technique
 
